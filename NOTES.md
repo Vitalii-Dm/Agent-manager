@@ -9,3 +9,7 @@ Working notes and dev journal for Daddy Agent.
 ## Data sources
 - `~/.claude/projects/{encoded-path}/*.jsonl` for sessions.
 - `~/.claude/todos/{sessionId}.json` for todos.
+
+## Chunk types
+- UserChunk, AIChunk, SystemChunk, CompactChunk.
+- Each carries timestamp, duration, tokens, cost, and tool metrics.
