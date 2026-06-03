@@ -13,3 +13,6 @@ Working notes and dev journal for Daddy Agent.
 ## Chunk types
 - UserChunk, AIChunk, SystemChunk, CompactChunk.
 - Each carries timestamp, duration, tokens, cost, and tool metrics.
+
+## Context categories
+- claude-md, mentioned-file, tool-output, thinking-text, team-coordination, user-message.
