@@ -16,3 +16,6 @@ Working notes and dev journal for Daddy Agent.
 
 ## Context categories
 - claude-md, mentioned-file, tool-output, thinking-text, team-coordination, user-message.
+
+## Path aliases
+- `@main/*`, `@renderer/*`, `@shared/*`, `@preload/*` — prefer over deep relative imports.
